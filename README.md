@@ -1,6 +1,6 @@
 #  Nazarena Contreras
 
-**Backend Developer Jr · Estudiante Ingeniería en Sistemas en UTN · Córdoba, Argentina**  
+**Backend Developer · Estudiante Ingeniería en Sistemas en UTN · Córdoba, Argentina**  
 📌 Open to work
 
 ---
@@ -29,6 +29,14 @@ Vengo del mundo de la atención al cliente, lo que me dio una perspectiva orient
 ---
 
 ## 🚀 Proyectos destacados
+
+### 🎫 Ticket Triage LLM *(en desarrollo)*
+Servicio en Python (FastAPI) que recibe tickets de soporte por webhook, los clasifica con un LLM mediante tool use y los envía a Slack.  
+Combina reglas deterministas, validación de la salida del modelo y una cola de revisión humana para los casos dudosos.  
+**Tecnologías:** Python · FastAPI · Anthropic API (tool use) · SQLite · Pydantic · pytest · Docker
+
+---
+
 
 ###  API Vivero
 API REST para gestión de clientes, plantas y ventas.  
